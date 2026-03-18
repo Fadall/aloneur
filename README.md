@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 A’LONEUR! — Data-Driven Web Application
 Overview
 
@@ -159,3 +160,7 @@ AI & Software Engineering Student
 GitHub: https://github.com/Fadall
 
 LinkedIn: https://www.linkedin.com/in/mohamed-el-fadilou-kebe-97826427a/
+=======
+# aloneur
+Aloneur — A React-based food delivery application featuring authentication, cart management, and order processing.
+>>>>>>> 2c6dc6817274f31f810bb2f999908a083a6a0f91
